@@ -1850,15 +1850,15 @@ function mountContourExercises(){
 const QUIZ_SETS = {
   "rad101-intents": [
     {
-      q: "A patient with rectal cancer receives chemoradiation <em>before</em> surgery, to shrink the tumor and make a clean operation more likely. What is the intent?",
+      q: "A patient with rectal cancer receives chemoradiation <em>before</em> surgery, to shrink the tumor and make a clean operation more likely. How does the radiation fit into this plan?",
       a: "<strong>Neoadjuvant.</strong> The radiation comes before the main treatment (surgery) to set that treatment up for success.",
     },
     {
-      q: "A woman has a lumpectomy for early breast cancer, then receives radiation to the breast to lower the chance the cancer comes back there. What is the intent?",
+      q: "A woman has a lumpectomy for early breast cancer, then receives radiation to the breast to lower the chance the cancer comes back there. How does the radiation fit into this plan?",
       a: "<strong>Adjuvant.</strong> The visible tumor is already gone. The radiation destroys any cancer cells left behind after surgery.",
     },
     {
-      q: "A patient with advanced head and neck cancer is not a candidate for surgery. She receives chemoradiation as her main treatment, aiming for cure. What is the intent?",
+      q: "A patient with advanced head and neck cancer is not a candidate for surgery. She receives chemoradiation as her main treatment, aiming for cure. How does the radiation fit into this plan?",
       a: "<strong>Definitive.</strong> Radiation, often with chemotherapy, is the main treatment, aiming to cure the cancer without an operation.",
     },
     {
@@ -1866,11 +1866,11 @@ const QUIZ_SETS = {
       a: "<strong>Palliative.</strong> The goal is relief of a symptom, not cure, which is why these courses are usually short.",
     },
     {
-      q: "A patient with lymphoma still has a large mass after finishing chemotherapy. Radiation is given to that mass to control what is left. What is the intent?",
+      q: "A patient with lymphoma still has a large mass after finishing chemotherapy. Radiation is given to that mass to control what is left. How does the radiation fit into this plan?",
       a: "<strong>Consolidative.</strong> The radiation follows another treatment (here, chemotherapy) to control the disease that remains.",
     },
     {
-      q: "A patient has three small metastases that are holding steady on medicines. Stereotactic radiation is offered to each one, aiming for long-term control. What is the intent?",
+      q: "A patient has three small metastases that are holding steady on medicines. Stereotactic radiation is offered to each one, aiming for long-term control. How does the radiation fit into this plan?",
       a: "<strong>Oligometastatic.</strong> Treating a few spots of spread in a carefully selected patient, usually alongside medicines. The goal is long-term control, not only symptom relief.",
     },
   ],

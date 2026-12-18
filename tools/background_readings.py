@@ -79,14 +79,14 @@ RAD101 = f"""
 ])}
 <p>Many patients receive more than one of these. The doctors often meet as a group, called a <strong>tumor board</strong>, to plan the order. Radiation can be the main treatment, it can come before or after surgery, it can be given at the same time as chemotherapy, or it can be given only to relieve a symptom such as pain.</p>
 
-<h3 id='intent-basics'>Treatment Intent: The Basic Words</h3>
-<p>Every treatment plan has a goal, and doctors call that goal the <strong>intent</strong>. You will see a handful of intent words in nearly every note, so it helps to learn them early. They answer two questions.</p>
-<p>The first question is <strong>what are we hoping to achieve?</strong> There are only two answers.</p>
+<h3 id='intent-basics'>The Goal of Treatment: Curative or Palliative</h3>
+<p>Every treatment plan has a goal, and doctors call that goal the <strong>intent</strong>. It answers one question: <strong>what are we hoping to achieve?</strong> There are two answers.</p>
 {compare(
     ("The goal is cure", "Curative", "<p>The aim is to get rid of the cancer for good. Patients usually accept a longer course and more side effects for that chance. Most early and locally advanced cancers are treated this way.</p>"),
     ("The goal is relief", "Palliative", "<p>The cancer cannot be cured, so the aim is to relieve a symptom, such as pain or bleeding, or to prevent a problem, such as a broken bone or pressure on the spinal cord. Courses are usually short, and side effects are kept to a minimum.</p>"),
 )}
-<p>The second question is <strong>when does radiation happen, compared with the other treatments?</strong> Most of these words are named by their timing around surgery.</p>
+<h3 id='timing'>When Radiation Fits Into the Plan</h3>
+<p>Radiation is often one part of a larger plan. These words describe <strong>when radiation happens, compared with the other treatments</strong>, and you will see them in nearly every note. Most are named by their timing around surgery.</p>
 <div class='flow-diagram'>
 <div class='flow-step'><div class='flow-num'>1</div><div class='flow-label'>Neoadjuvant: treatment <em>before</em> surgery</div></div>
 <div class='flow-arrow'>&rarr;</div>
@@ -100,7 +100,7 @@ RAD101 = f"""
 <div class='spec-row'><dt>Definitive</dt><dd>Radiation is the <em>main</em> treatment, in place of surgery, often with chemotherapy. Cervical and anal cancers are usually treated this way.</dd></div>
 <div class='spec-row'><dt>Concurrent</dt><dd>Chemotherapy given <em>at the same time</em> as radiation, usually to make the radiation work better. This is often called chemoradiation.</dd></div>
 </dl>
-<p>Neoadjuvant, adjuvant, and definitive treatment are all usually curative. Near the end of this reading you will see the full list of intents, including a few less common ones.</p>
+<p>Near the end of this reading you will see these terms again, along with a few less common ones.</p>
 
 <h3 id='workflow'>A Patient's Journey Through Radiation</h3>
 <p>Every patient who receives radiation goes through the same steps, in the same order. If you ever feel lost in clinic, ask yourself which step the patient is on.</p>
@@ -159,18 +159,35 @@ RAD101 = f"""
 <p>This is why a cure-focused course often lasts weeks, and why missed treatments matter. There are two common exceptions. Stereotactic treatment works when the target is small and the beams can hit it very precisely, so very little healthy tissue sits in the high-dose area and a few large fractions become safe. Palliative treatment, such as a single 8 Gy treatment for a painful bone metastasis, works because the goal is relief rather than long-term control, and the dose is modest enough for the tissue around it.</p>
 
 <h3 id='intent'>The Goal of Treatment (Intent)</h3>
-<p>Doctors call the goal of treatment its <strong>intent</strong>. It has two layers. The first is the big goal: <strong>cure</strong>, or <strong>relief of symptoms</strong> (palliation). The second is the specific role radiation plays in reaching that goal.</p>
-{table(["Intent", "What it means", "Example"], [
-    ["<strong>Curative</strong>", "Get rid of the cancer for good. The next three roles usually serve this goal.", "Any of the next three examples"],
+<p>Doctors call the goal of treatment its <strong>intent</strong>. Every course of radiation has one of two goals.</p>
+{compare(
+    ("The goal is cure", "Curative", "<p>The aim is to get rid of the cancer for good. A longer course and more side effects are accepted for the chance at cure.</p>"),
+    ("The goal is relief", "Palliative", "<p>The aim is to relieve or prevent symptoms when cure is not possible. Courses are short, and side effects are kept to a minimum. <em>Example: one treatment for a painful bone metastasis.</em></p>"),
+)}
+
+<h3 id='role'>When Radiation Fits Into the Plan</h3>
+<p>Separately from the goal, every course of radiation has a place in the overall plan: when it is given and what job it does alongside the other treatments.</p>
+{table(["Term", "What it means", "Example"], [
     ["<strong>Definitive</strong>", "Radiation, often with chemotherapy, is the main treatment and replaces surgery.", "Chemoradiation for anal or cervical cancer"],
-    ["<strong>Neoadjuvant</strong>", "Radiation <em>before</em> surgery, to shrink the tumor or make surgery more successful.", "Rectal cancer before surgery"],
-    ["<strong>Adjuvant</strong>", "Radiation <em>after</em> surgery, to destroy cancer cells left behind.", "Breast radiation after a lumpectomy"],
+    ["<strong>Neoadjuvant</strong>", "Radiation given <em>before</em> the main treatment, usually surgery, to shrink the tumor or make surgery easier and more effective.", "Chemoradiation before surgery for locally advanced rectal cancer"],
+    ["<strong>Adjuvant</strong>", "Radiation given <em>after</em> the main treatment to lower the risk of the cancer coming back.", "Whole-breast radiation after a lumpectomy"],
     ["<strong>Consolidative</strong>", "Radiation after another treatment, usually chemotherapy, to control what is left.", "Radiation to a lymphoma mass still present after chemotherapy"],
     ["<strong>Oligometastatic</strong>", "Treating a few spots of spread, in selected patients, for long-term control.", "Stereotactic radiation to a few metastases alongside medicines"],
-    ["<strong>Palliative</strong>", "Relieve symptoms or prevent problems, without aiming for cure.", "One treatment for a painful bone metastasis"],
 ])}
 <div class='big-idea'>Name the goal before you name a dose. The goal decides how many side effects are acceptable, how long the course should be, and how aggressive the plan is.</div>
 <div class='quiz-carousel' data-quiz-set='rad101-intents'></div>
+
+<h3 id='professionalism'>Professionalism on the Rotation</h3>
+<p>None of this is complicated, but it is what patients and attendings notice first.</p>
+<ul>
+<li><strong>Be early.</strong> Arrive before the first patient or huddle, and know the day&rsquo;s schedule. If you will be late or out, tell your resident or attending ahead of time, not after.</li>
+<li><strong>Dress the part.</strong> Wear professional attire or clean scrubs, depending on the department, with your ID badge visible. Skip strong fragrance, since many patients on treatment have nausea.</li>
+<li><strong>Be present in the room.</strong> Put your phone away. Do not shuffle papers or type while the patient is talking. Sit down if you can, make eye contact, and introduce yourself and your role.</li>
+<li><strong>Pay attention to the patient, not just the attending.</strong> The conversation in the room is part of your learning, not background while you wait to present. Notice how the patient is doing and what they are worried about.</li>
+<li><strong>Respect privacy.</strong> Knock before entering, keep patients covered during exams, and do not discuss patients in hallways or elevators.</li>
+<li><strong>Know the whole team.</strong> Learn the names of the therapists, nurses, dosimetrists, physicists, and front desk staff. They run the department and will teach you a lot.</li>
+<li><strong>Follow through.</strong> If you say you will look something up, do it and report back. It is always fine to say, &ldquo;I do not know, but I will find out.&rdquo;</li>
+</ul>
 
 <h3 id='path'>Where the Next Five Readings Go</h3>
 <p>These six readings tell one story. Each disease-site module later applies the same story to one kind of cancer.</p>
